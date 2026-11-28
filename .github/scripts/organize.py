@@ -72,6 +72,7 @@ RULES = {
         "sliding window", "minimum window substring", "longest substring without",
         "longest repeating character replacement", "maximum number of vowels",
         "max consecutive ones", "permutation in string", "find all anagrams in a string",
+        "count valid substrings", "valid substrings",
     ],
     "Prefix Sum": [
         "prefix sum", "subarray sum equals", "range sum query", "contiguous array",
